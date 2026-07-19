@@ -1,0 +1,226 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Business Chatbot</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+header{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+}
+
+.container{
+
+    width:70%;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+
+}
+
+h2{
+
+    text-align:center;
+    color:#0d6efd;
+    margin-bottom:25px;
+
+}
+
+textarea{
+
+    width:100%;
+    height:120px;
+    padding:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+
+}
+
+button{
+
+    width:100%;
+    margin-top:20px;
+    padding:12px;
+    background:#0d6efd;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+
+}
+
+button:hover{
+
+    background:#084298;
+
+}
+
+.answer{
+
+    margin-top:30px;
+    background:#eef7ff;
+    padding:20px;
+    border-left:5px solid #0d6efd;
+    border-radius:5px;
+
+}
+
+.examples{
+
+    margin-top:30px;
+
+}
+
+.examples ul{
+
+    margin-left:20px;
+
+}
+
+footer{
+
+    margin-top:40px;
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>AI Business Insights</h1>
+
+</header>
+
+<nav>
+
+<a href="/">Home</a>
+
+<a href="/dashboard">Dashboard</a>
+
+<a href="/predict">Prediction</a>
+
+<a href="/chatbot">AI Chatbot</a>
+
+<a href="/eda">EDA</a>
+
+<a href="/about">About</a>
+
+</nav>
+
+<div class="container">
+
+<h2>Ask AI About Your E-commerce Business</h2>
+
+<form method="POST">
+
+<textarea
+name="question"
+placeholder="Example: Which product category generated the highest revenue?"
+required></textarea>
+
+<button type="submit">
+
+Generate Insight
+
+</button>
+
+</form>
+
+{% if answer %}
+
+<div class="answer">
+
+<h3>AI Response</h3>
+
+<p>{{ answer }}</p>
+
+</div>
+
+{% endif %}
+
+<div class="examples">
+
+<h3>Example Questions</h3>
+
+<ul>
+
+<li>Summarize this dataset.</li>
+
+<li>Which state generated the highest revenue?</li>
+
+<li>Which payment method is most popular?</li>
+
+<li>What are the top selling product categories?</li>
+
+<li>How can the company increase revenue?</li>
+
+<li>Suggest marketing strategies.</li>
+
+<li>How can delivery performance be improved?</li>
+
+<li>What insights can management use?</li>
+
+<li>Which customers contribute the most revenue?</li>
+
+<li>Provide five business recommendations.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>AI-Powered E-commerce Sales Analytics</p>
+
+</footer>
+
+</body>
+
+</html>
+```
